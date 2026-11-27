@@ -1,0 +1,18 @@
+name: Daily stats
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 stats/make_stats.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add art/stats.svg art/stats_light.svg stats/state.json
+          git diff --cached --quiet || (git commit -m "Daily stats" && git push)
