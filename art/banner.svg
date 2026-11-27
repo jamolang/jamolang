@@ -15,7 +15,7 @@
 @keyframes blink { 50% { opacity: 0; } }
 @keyframes built { 0%,45% { opacity: 0; } 50%,92% { opacity: 1; } 100% { opacity: 0; } }
 </style>
-<defs><radialGradient id="glow" cx="78%" cy="60%" r="60%"><stop offset="0" stop-color="#4a1838"/><stop offset="1" stop-color="#1a0f22"/></radialGradient><clipPath id="typed"><rect class="type" x="560" y="268" width="330" height="40"/></clipPath></defs>
+<defs><radialGradient id="glow" cx="78%" cy="60%" r="60%"><stop offset="0" stop-color="#4a1838"/><stop offset="1" stop-color="#1a0f22"/></radialGradient><clipPath id="typed"><rect class="type" x="556" y="286" width="330" height="44"/></clipPath></defs>
 <rect width="1200" height="380" rx="18" fill="url(#glow)"/>
 <circle class="twinkle" style="animation-delay:0.0s" cx="120" cy="330" r="2" fill="#fff3e6"/>
 <circle class="twinkle" style="animation-delay:0.4s" cx="300" cy="300" r="1.5" fill="#fff3e6"/>
