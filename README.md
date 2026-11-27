@@ -19,7 +19,15 @@
 </p>
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="art/factory.svg"><img src="art/factory_light.svg" width="100%" alt="The Jamo factory: code files go into a jam press and tiny .exe jars come out"></picture>
+</p>
+
+<p align="center">
   <img src="art/code.svg" width="640" alt="A window with a circle in 12 lines of Jamo">
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="art/stats.svg"><img src="art/stats_light.svg" width="100%" alt="How many days old Jamo is, its releases, and a jar filling with visitors"></picture>
 </p>
 
 <h3 align="center">
