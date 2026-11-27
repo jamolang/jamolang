@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/jamolang/jamo/releases"><img src="art/versions.svg" width="100%" alt="One jam jar for every release, from 0.1 to 0.7"></a>
+</p>
+
+<p align="center">
   <img src="art/code.svg" width="640" alt="A window with a circle in 12 lines of Jamo">
 </p>
 
