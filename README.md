@@ -30,6 +30,10 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="art/stats.svg"><img src="art/stats_light.svg" width="100%" alt="How many days old Jamo is, its releases, and a jar filling with visitors"></picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/jamolang/jamo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="art/mascot.svg"><img src="art/mascot_light.svg" width="100%" alt="A jam blob waves hi and points at the button: get Jamo, free, for Windows"></picture></a>
+</p>
+
 <h3 align="center">
   <a href="https://github.com/jamolang/jamo">The language</a> &nbsp;·&nbsp;
   <a href="https://github.com/jamolang/jamo/releases/latest">Download</a> &nbsp;·&nbsp;
