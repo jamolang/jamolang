@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/banner.svg" width="100%" alt="Jamo: a friendly programming language">
+  <img src="art/banner_v2.svg" width="100%" alt="Jamo: a friendly programming language">
 </p>
 
 <p align="center">
