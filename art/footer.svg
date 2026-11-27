@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+<style>
+.w1 { animation: slide 9s linear infinite; } .w2 { animation: slide 13s linear infinite reverse; }
+@keyframes slide { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+</style>
+<path class="w2" fill="#a3123f" opacity=".7" d="M0 54 q150 -26 300 0 q150 26 300 0 q150 -26 300 0 q150 26 300 0 q150 -26 300 0 q150 26 300 0 V120 H0 Z"/>
+<path class="w1" fill="#d6245a" d="M0 70 q150 -22 300 0 q150 22 300 0 q150 -22 300 0 q150 22 300 0 q150 -22 300 0 q150 22 300 0 V120 H0 Z"/>
+</svg>
