@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/banner_v2.svg" width="100%" alt="Jamo: a friendly programming language">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="art/banner_v2.svg"><img src="art/banner_light.svg" width="100%" alt="Jamo: a friendly programming language"></picture>
 </p>
 
 <p align="center">
@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <img src="art/features.svg" width="100%" alt="Tiny .exe files, games built in, fast, written in Jamo">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="art/features.svg"><img src="art/features_light.svg" width="100%" alt="Tiny .exe files, games built in, fast, written in Jamo"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jamolang/jamo/releases"><img src="art/versions.svg" width="100%" alt="One jam jar for every release, from 0.1 to 0.7"></a>
+  <a href="https://github.com/jamolang/jamo/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="art/versions.svg"><img src="art/versions_light.svg" width="100%" alt="One jam jar for every release, from 0.1 to 0.7"></picture></a>
 </p>
 
 <p align="center">
